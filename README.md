@@ -1,16 +1,57 @@
-## Hi there 👋
+Вот компактная шпаргалка по Markdown:
 
-<!--
-**rammvier10/rammvier10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Заголовки
+# H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
 
-Here are some ideas to get you started:
+### Текст
+*курсив* или _курсив_
+**жирный** или __жирный__
+**_жирный курсив_**
+~~зачёркнутый~~
+`код`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Списки
+- Неупорядоченный
+* Список
++ Варианты
+
+1. Упорядоченный
+2. Список
+
+### Ссылки и изображения
+[Текст ссылки](URL)
+![Альт-текст](URL-изображения)
+
+### Код
+````markdown
+язык
+блок кода
+````
+
+### Таблицы
+| Заголовок | Заголовок |
+| --------- | --------- |
+| Ячейка    | Ячейка    |
+
+### Цитаты
+> Цитата
+>> Вложенная цитата
+
+### Горизонтальная линия
+---
+***
+___
+
+### HTML
+<details>
+<summary>Спойлер</summary>
+Скрытый текст
+</details>
+
+### Экранирование
+\* Экранированный символ \*
